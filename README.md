@@ -16,5 +16,5 @@
 
 不再需要：Python 环境、xhx.py / xhx_gui.py、xhx-ext 文件夹、任何 bat 文件——扩展文件、图标、Python 运行时全部封在 exe 里。
 
-实测验收：真实点击 [⚡ 一键提取 Token] → 拿到 432 字符 token，账号 RaccoonNatalie，过期 2027-01-13 17:01，已进剪贴板。
+实测验收：真实点击 [⚡ 一键提取 Token] → 拿到 432 字符 token 
 打开Microsoft Edge浏览器，登录小浣熊官网，双击直接用
